@@ -2,7 +2,7 @@
 
 ### SETI anomaly detection with unsupervised machine learning
 
-**Tigran Arzumanyan** developed this final project for the **Machine Learning** course at the **French University in Armenia (UFAR)** in the 2026–2027 academic year, under the supervision of **[Dr. Varazdat Avetisyan](https://www.linkedin.com/in/varazdat-avetisyan-phd-66346650/)**.
+**Tigran Arzumanyan** developed this final project for the **Machine Learning** course at the **French University in Armenia (UFAR)** in the 2026–2027 academic year, under the supervision of Varazdat Avetisyan and Varuzhan Baghdasaryan
 
 [![Open SETI Explorer](https://img.shields.io/badge/SETI_Explorer-Open-087F80?style=for-the-badge)](https://seti-explorer.navybatch17.chatgpt.site/)
 [![View notebook](https://img.shields.io/badge/Notebook-Jupyter-C5551F?style=for-the-badge)](SETI_Anomaly_Detection_Final.ipynb)
